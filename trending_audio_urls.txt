@@ -1,0 +1,13 @@
+# Trending Gaming & Phonk Audio Watchlist
+# Add one URL per line (YouTube, YouTube Shorts, Reels, TikTok, SoundCloud)
+# Lines starting with '#' or empty lines are ignored.
+# Run `python clipfarm.py sync-audio` or click "Sync Audio" in the web dashboard to download.
+
+# 1. Montagem Mysterious Game - LXNGVX
+https://www.youtube.com/watch?v=dJM5DN1mMls
+
+# 2. METAMORPHOSIS - INTERWORLD
+https://www.youtube.com/watch?v=NS9z2QHcZdY
+
+# 3. Close Eyes - DVRST
+https://www.youtube.com/watch?v=ao4RCon11eY

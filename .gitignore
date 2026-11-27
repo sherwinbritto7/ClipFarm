@@ -1,0 +1,34 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Secrets & Local Studio Config (auto-generated on first run; contains API tokens)
+config.json
+*.env
+.env*
+
+# Working Data, Sessions, Tokens & Raw Media
+work/*
+!work/.gitkeep
+
+output/*
+!output/.gitkeep
+
+input/*
+!input/.gitkeep
+
+gameplay_bg/*
+!gameplay_bg/.gitkeep
+
+# Large Binaries (install via README.md)
+bin/*.exe
+!bin/.gitkeep
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

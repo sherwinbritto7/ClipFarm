@@ -1,0 +1,8 @@
+# Creator Watchlist (1 channel URL per line)
+# Channels will be polled for recent uploads (Suggestions Only - NO auto-ingest)
+# Optional profile sections: # [india_gaming], # [global_general], or # [all]
+
+# [india_gaming]
+
+# [global_general]
+# Add English / global stream or podcast URLs below (1 per line)
